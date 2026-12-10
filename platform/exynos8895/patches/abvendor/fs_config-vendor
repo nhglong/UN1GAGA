@@ -933,6 +933,7 @@ vendor/lib64/hw/android.hardware.memtrack@1.0-impl.so 0 0 644 capabilities=0x0
 vendor/lib64/hw/android.hardware.sensors@1.0-impl.so 0 0 644 capabilities=0x0
 vendor/lib64/hw/audio.bluetooth.default.so 0 0 644 capabilities=0x0
 vendor/lib64/hw/audio.primary.default.so 0 0 644 capabilities=0x0
+vendor/lib64/hw/audio.primary.universal8895.so 0 0 644 capabilities=0x0
 vendor/lib64/hw/audio.r_submix.default.so 0 0 644 capabilities=0x0
 vendor/lib64/hw/audio.sec_primary.default.so 0 0 644 capabilities=0x0
 vendor/lib64/hw/audio.usb.default.so 0 0 644 capabilities=0x0

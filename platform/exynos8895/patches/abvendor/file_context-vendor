@@ -932,6 +932,7 @@
 /vendor/lib64/hw/android\.hardware\.sensors@1\.0-impl\.so u:object_r:vendor_file:s0
 /vendor/lib64/hw/audio\.bluetooth\.default\.so u:object_r:vendor_file:s0
 /vendor/lib64/hw/audio\.primary\.default\.so u:object_r:vendor_file:s0
+/vendor/lib64/hw/audio\.primary\.universal8895\.so u:object_r:vendor_file:s0
 /vendor/lib64/hw/audio\.r_submix\.default\.so u:object_r:vendor_file:s0
 /vendor/lib64/hw/audio\.sec_primary\.default\.so u:object_r:vendor_file:s0
 /vendor/lib64/hw/audio\.usb\.default\.so u:object_r:vendor_file:s0
